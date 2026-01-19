@@ -1,0 +1,21 @@
+{
+    "name": "langchain-demo",
+    "version": "1.0.0",
+    "description": "LangChain demo project",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "node index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "langchain": "^0.3.0",
+        "@langchain/openai": "^0.3.0",
+        "@langchain/core": "^0.3.0",
+        "zod": "^3.23.8",
+        "zod-to-json-schema": "^3.23.1",
+        "dotenv": "^16.4.5"
+    }
+}
